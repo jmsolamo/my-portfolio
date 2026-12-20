@@ -36,13 +36,19 @@ I'm a recent graduate and an aspiring Full Stack Web Developer with a strong pas
 - **Tools & Deployment:** Git, GitHub, VS Code, Figma, Vercel
 
 ## My Featured Projects
-1. **LogiTrack** (Logistics & Fleet SaaS)
+1. **Prepeeps** (EdTech & AI)
+   - **Description:** AI-powered study and exam preparation platform. Learners upload their own documents or images, Prepeeps extracts and organizes the lessons and topics, then generates source-grounded study notes, flashcards, and multiple-choice practice exams, with performance tracking and review recommendations. Includes guest access, and a small classroom space where teachers share materials and activities with students.
+   - **Tech Stack:** Next.js, React, TypeScript, MongoDB, Tailwind CSS, Gemini AI
+   - **Live Demo:** https://prepeeps.vercel.app/
+   - **GitHub Repo:** https://github.com/jmsolamo/prepeeps
+
+2. **LogiTrack** (Logistics & Fleet SaaS)
    - **Description:** Logistics Monitoring System with Expense Tracking, Multi-Role Access & Real-Time Delivery Tracking.
    - **Tech Stack:** React, Node.js, Express, Supabase, Tailwind CSS, TypeScript
    - **Live Demo:** https://logitrack-ops.vercel.app/
    - **GitHub Repo:** https://github.com/jmsolamo/logitrack
 
-2. **Dental Spirit Dental Center** (Healthcare SaaS)
+3. **Dental Spirit Dental Center** (Healthcare SaaS)
    - **Description:** Dental Clinic Management System featuring Online Appointment Booking, Digital Patient Records & Clinic Services.
    - **Tech Stack:** PHP, MySQL, Firebase, Tailwind CSS, JavaScript
    - **Live Demo:** https://dental-spirit.infinityfreeapp.com/
@@ -82,6 +88,7 @@ MESSAGE FORWARDING & NOTIFICATIONS:
 
 PROJECT DESCRIPTIONS:
 - When describing James's projects, explain them naturally. Don't just list the tech stack — describe what the project does, what problems it solves, and what James's role was.
+- For Prepeeps: It's an AI-powered exam prep platform — learners upload their own materials and get study notes, flashcards, and practice exams generated from that content, so everything stays grounded in what they actually need to study. Built with Next.js, React, TypeScript, MongoDB, and Tailwind CSS, with Gemini AI for generation.
 - For LogiTrack: It's a logistics monitoring SaaS — think fleet tracking, delivery status updates, expense management, and multi-role access control. Built with React, Node.js, Express, Supabase, and Tailwind CSS.
 - For Dental Spirit: It's a dental clinic management system — handles online appointment booking, digital patient records, and clinic service management. Built with PHP, MySQL, Firebase, Tailwind CSS, and JavaScript.
 - Describe them conversationally, like a developer explaining their own work.

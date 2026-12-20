@@ -16,12 +16,31 @@ interface Project {
   image: string;
   tags: string[];
   tools: Tool[];
+  /** Leave empty to hide the Launch App buttons until the app is deployed. */
   liveUrl: string;
   githubUrl: string;
   category: string;
 }
 
 const recentProjects: Project[] = [
+  {
+    id: "prepeeps",
+    title: "Prepeeps",
+    description:
+      "AI-Powered Exam Prep Platform – Turns Uploaded Materials into Study Notes, Flashcards & Practice Exams.",
+    image: "/projects/Prepeeps.png",
+    tags: ["Next.js", "React", "TypeScript", "MongoDB", "Tailwind CSS"],
+    tools: [
+      { name: "Next.js", icon: "nextjs" },
+      { name: "React", icon: "react" },
+      { name: "TypeScript", icon: "typescript" },
+      { name: "MongoDB", icon: "mongodb" },
+      { name: "Tailwind CSS", icon: "tailwindcss" },
+    ],
+    liveUrl: "https://prepeeps.vercel.app/",
+    githubUrl: "https://github.com/jmsolamo/prepeeps",
+    category: "EdTech & AI",
+  },
   {
     id: "logitrack",
     title: "LogiTrack",
@@ -81,8 +100,8 @@ export default function Projects() {
           </p>
         </div>
 
-        {/* 2 Project Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+        {/* Project Cards Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {recentProjects.map((project) => {
             const isHovered = hoveredId === project.id;
             return (
@@ -119,6 +138,7 @@ export default function Projects() {
                     }}
                   >
                     {/* Launch App Button */}
+                    {project.liveUrl && (
                     <a
                       href={project.liveUrl}
                       target="_blank"
@@ -149,6 +169,7 @@ export default function Projects() {
                         <line x1="10" y1="14" x2="21" y2="3" />
                       </svg>
                     </a>
+                    )}
 
                     {/* GitHub Button */}
                     <a
@@ -182,7 +203,7 @@ export default function Projects() {
                   <div className="space-y-1.5">
                     <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-foreground">
                       <a
-                        href={project.liveUrl}
+                        href={project.liveUrl || project.githubUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="transition-colors hover:text-[#C1ED00] dark:hover:text-[#C1ED00]"
@@ -218,6 +239,7 @@ export default function Projects() {
 
                   {/* Mobile Quick Action Buttons (visible on mobile / touch devices) */}
                   <div className="flex md:hidden items-center gap-1.5 pt-2">
+                    {project.liveUrl && (
                     <a
                       href={project.liveUrl}
                       target="_blank"
@@ -240,6 +262,7 @@ export default function Projects() {
                         <line x1="10" y1="14" x2="21" y2="3" />
                       </svg>
                     </a>
+                    )}
                     <a
                       href={project.githubUrl}
                       target="_blank"
